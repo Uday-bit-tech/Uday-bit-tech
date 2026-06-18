@@ -14,3 +14,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Uday Badhai 👋
+
+🎯 Goal: SSC CGL (Income Tax Inspector)
+
+💻 Learning:
+- Python
+- Git & GitHub
+- Open Source
+- AI Development
+
+🚀 Projects:
+- AI Powered Code Reviewer
+- Campus Nexus
+- Student Result System
+- Calculator
+
+📚 Current Focus:
+- SSC CGL Preparation
+- Python Development
+- Open Source Contributions
